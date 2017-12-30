@@ -1,0 +1,2 @@
+About application requirements READ_PHONE_STATE permissions are explained:
+In order to better optimize applications, we do not save the user's personal privacy information.
